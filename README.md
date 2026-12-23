@@ -1,4 +1,7 @@
-# BharatYatra AI — Smart India Tourism Planner
+# BharatYatra AI — Academic Class Project
+
+> A college coursework project exploring an India travel-planning experience using a local destination dataset and browser-based planning tools.
+
 
 A premium, browser-first India travel planner built with React, Vite, Tailwind CSS and a local destination dataset. It has no accounts, API keys, paid services, or backend dependency.
 
@@ -69,3 +72,8 @@ src/
   utils/          Storage, recommendation, itinerary, budget helpers
 public/           Service worker and web app manifest
 ```
+
+
+## Academic context and scope
+
+BharatYatra AI was developed as a college class project. Its destination browsing, recommendation scoring, itinerary planning, and budget estimates are implemented using local project data and rule-based logic. Optional Gemini and ElevenLabs integrations require server-side environment variables; without them, the core planner remains usable. It is a student demonstration project, not a live booking or travel-agency service.
